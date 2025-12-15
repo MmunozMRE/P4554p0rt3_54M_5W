@@ -1,0 +1,16 @@
+D:\GitHub-Repo\ServiciosWeb_SAM_Pasaportes\OneDrive_1_4-12-2025\CODIGO_FUENTE\SamWS\SGACServices\bin\Debug\SGACServices.dll.config
+D:\GitHub-Repo\ServiciosWeb_SAM_Pasaportes\OneDrive_1_4-12-2025\CODIGO_FUENTE\SamWS\SGACServices\bin\Debug\SGACServices.dll
+D:\GitHub-Repo\ServiciosWeb_SAM_Pasaportes\OneDrive_1_4-12-2025\CODIGO_FUENTE\SamWS\SGACServices\bin\Debug\SGACServices.pdb
+D:\GitHub-Repo\ServiciosWeb_SAM_Pasaportes\OneDrive_1_4-12-2025\CODIGO_FUENTE\SamWS\SGACServices\bin\Debug\log4net.dll
+D:\GitHub-Repo\ServiciosWeb_SAM_Pasaportes\OneDrive_1_4-12-2025\CODIGO_FUENTE\SamWS\SGACServices\bin\Debug\log4net.xml
+D:\GitHub-Repo\ServiciosWeb_SAM_Pasaportes\OneDrive_1_4-12-2025\CODIGO_FUENTE\SamWS\SGACServices\obj\Debug\SGACServices.csprojResolveAssemblyReference.cache
+D:\GitHub-Repo\ServiciosWeb_SAM_Pasaportes\OneDrive_1_4-12-2025\CODIGO_FUENTE\SamWS\SGACServices\obj\Debug\SGACServices.dll
+D:\GitHub-Repo\ServiciosWeb_SAM_Pasaportes\OneDrive_1_4-12-2025\CODIGO_FUENTE\SamWS\SGACServices\obj\Debug\SGACServices.pdb
+D:\GitHub-Repo\P4554p0rt3_54M_5W\SamWS\SGACServices\bin\Debug\SGACServices.dll.config
+D:\GitHub-Repo\P4554p0rt3_54M_5W\SamWS\SGACServices\bin\Debug\SGACServices.dll
+D:\GitHub-Repo\P4554p0rt3_54M_5W\SamWS\SGACServices\bin\Debug\SGACServices.pdb
+D:\GitHub-Repo\P4554p0rt3_54M_5W\SamWS\SGACServices\bin\Debug\log4net.dll
+D:\GitHub-Repo\P4554p0rt3_54M_5W\SamWS\SGACServices\bin\Debug\log4net.xml
+D:\GitHub-Repo\P4554p0rt3_54M_5W\SamWS\SGACServices\obj\Debug\SGACServices.csprojResolveAssemblyReference.cache
+D:\GitHub-Repo\P4554p0rt3_54M_5W\SamWS\SGACServices\obj\Debug\SGACServices.dll
+D:\GitHub-Repo\P4554p0rt3_54M_5W\SamWS\SGACServices\obj\Debug\SGACServices.pdb

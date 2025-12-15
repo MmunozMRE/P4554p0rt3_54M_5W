@@ -1,0 +1,101 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2013
+VisualStudioVersion = 12.0.21005.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SAMServices", "SAMServices\SAMServices.csproj", "{A514EDF4-CB53-4A5B-9DFC-41D1A5379DDE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SGACServices", "SGACServices\SGACServices.csproj", "{38716630-6479-40C0-A070-2D42616168A4}"
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "SgacWebsite", "http://localhost:57047", "{9042CD76-93EA-4E9B-801B-486068B7BEB8}"
+	ProjectSection(WebsiteProperties) = preProject
+		UseIISExpress = "true"
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.5"
+		ProjectReferences = "{38716630-6479-40c0-a070-2d42616168a4}|SGACServices.dll;"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_57047"
+		Debug.AspNetCompiler.PhysicalPath = "..\SgacWebsite\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_57047\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_57047"
+		Release.AspNetCompiler.PhysicalPath = "..\SgacWebsite\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_57047\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		SlnRelativePath = "..\SgacWebsite\"
+		DefaultWebSiteLanguage = "Visual C#"
+	EndProjectSection
+	ProjectSection(WebsiteProperties) = preProject
+		UseIISExpress = "true"
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.5"
+		ProjectReferences = "{38716630-6479-40c0-a070-2d42616168a4}|SGACServices.dll;"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_57047"
+		Debug.AspNetCompiler.PhysicalPath = "..\SgacWebsite\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_57047\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_57047"
+		Release.AspNetCompiler.PhysicalPath = "..\SgacWebsite\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_57047\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		SlnRelativePath = "..\SgacWebsite\"
+		DefaultWebSiteLanguage = "Visual C#"
+	EndProjectSection
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "SamWebsite", "http://localhost:56811", "{402F7BFE-5952-43B7-AB6D-B7274118A40C}"
+	ProjectSection(WebsiteProperties) = preProject
+		UseIISExpress = "true"
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.5"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_56811"
+		Debug.AspNetCompiler.PhysicalPath = "..\SamWebsite\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_56811\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_56811"
+		Release.AspNetCompiler.PhysicalPath = "..\SamWebsite\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_56811\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		SlnRelativePath = "..\SamWebsite\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A514EDF4-CB53-4A5B-9DFC-41D1A5379DDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A514EDF4-CB53-4A5B-9DFC-41D1A5379DDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A514EDF4-CB53-4A5B-9DFC-41D1A5379DDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A514EDF4-CB53-4A5B-9DFC-41D1A5379DDE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{38716630-6479-40C0-A070-2D42616168A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38716630-6479-40C0-A070-2D42616168A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38716630-6479-40C0-A070-2D42616168A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38716630-6479-40C0-A070-2D42616168A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9042CD76-93EA-4E9B-801B-486068B7BEB8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9042CD76-93EA-4E9B-801B-486068B7BEB8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9042CD76-93EA-4E9B-801B-486068B7BEB8}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{9042CD76-93EA-4E9B-801B-486068B7BEB8}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{402F7BFE-5952-43B7-AB6D-B7274118A40C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{402F7BFE-5952-43B7-AB6D-B7274118A40C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{402F7BFE-5952-43B7-AB6D-B7274118A40C}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{402F7BFE-5952-43B7-AB6D-B7274118A40C}.Release|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

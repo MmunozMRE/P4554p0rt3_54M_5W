@@ -1,0 +1,14 @@
+D:\GitHub-Repo\ServiciosWeb_SAM_Pasaportes\OneDrive_1_4-12-2025\CODIGO_FUENTE\SamWS\SAMServices\bin\Debug\SAMServices.dll.config
+D:\GitHub-Repo\ServiciosWeb_SAM_Pasaportes\OneDrive_1_4-12-2025\CODIGO_FUENTE\SamWS\SAMServices\bin\Debug\SAMServices.dll
+D:\GitHub-Repo\ServiciosWeb_SAM_Pasaportes\OneDrive_1_4-12-2025\CODIGO_FUENTE\SamWS\SAMServices\bin\Debug\SAMServices.pdb
+D:\GitHub-Repo\ServiciosWeb_SAM_Pasaportes\OneDrive_1_4-12-2025\CODIGO_FUENTE\SamWS\SAMServices\bin\Debug\log4net.dll
+D:\GitHub-Repo\ServiciosWeb_SAM_Pasaportes\OneDrive_1_4-12-2025\CODIGO_FUENTE\SamWS\SAMServices\bin\Debug\log4net.xml
+D:\GitHub-Repo\ServiciosWeb_SAM_Pasaportes\OneDrive_1_4-12-2025\CODIGO_FUENTE\SamWS\SAMServices\obj\Debug\SAMServices.dll
+D:\GitHub-Repo\ServiciosWeb_SAM_Pasaportes\OneDrive_1_4-12-2025\CODIGO_FUENTE\SamWS\SAMServices\obj\Debug\SAMServices.pdb
+D:\GitHub-Repo\P4554p0rt3_54M_5W\SamWS\SAMServices\bin\Debug\SAMServices.dll.config
+D:\GitHub-Repo\P4554p0rt3_54M_5W\SamWS\SAMServices\bin\Debug\SAMServices.dll
+D:\GitHub-Repo\P4554p0rt3_54M_5W\SamWS\SAMServices\bin\Debug\SAMServices.pdb
+D:\GitHub-Repo\P4554p0rt3_54M_5W\SamWS\SAMServices\bin\Debug\log4net.dll
+D:\GitHub-Repo\P4554p0rt3_54M_5W\SamWS\SAMServices\bin\Debug\log4net.xml
+D:\GitHub-Repo\P4554p0rt3_54M_5W\SamWS\SAMServices\obj\Debug\SAMServices.dll
+D:\GitHub-Repo\P4554p0rt3_54M_5W\SamWS\SAMServices\obj\Debug\SAMServices.pdb

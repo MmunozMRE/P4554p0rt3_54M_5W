@@ -1,0 +1,13 @@
+<publishData>
+  <publishTarget publishUrl="http://localhost:9900/">
+    <file relUrl="bin/SAMServices.dll.config" publishTime="04/21/2016 01:12:13" />
+    <file relUrl="bin/SAMServices.dll" publishTime="04/21/2016 04:18:03" />
+    <file relUrl="bin/log4net.dll" publishTime="04/20/2016 17:21:22" />
+    <file relUrl="SamService.svc" publishTime="04/21/2016 01:09:26" />
+    <file relUrl="Web.config" publishTime="04/21/2016 01:12:13" />
+    <file relUrl="bin/log4net.xml" publishTime="04/20/2016 17:21:22" />
+    <file relUrl="bin/sgac.log" publishTime="04/21/2016 02:39:58" />
+    <file relUrl="SAMServices.service.SamService.svc" publishTime="04/21/2016 04:18:04" />
+    <file relUrl="bin/SAMServices.pdb" publishTime="04/21/2016 04:18:03" />
+  </publishTarget>
+</publishData>
